@@ -17,6 +17,8 @@
   };
 
   inputs.herdr.url = "github:herdrdev/herdr?rev=e8d7d9705a7a2c89cef4dd42079379f05685af87";
+  inputs.herdr.inputs.nixpkgs.follows = "nixpkgs";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
   outputs = { herdr, ... }:
     let
