@@ -16,13 +16,13 @@
     ];
   };
 
-  inputs.herdr.url = "github:herdrdev/herdr?rev=e8d7d9705a7a2c89cef4dd42079379f05685af87";
+  inputs.herdr.url = "github:herdrdev/herdr?rev=3e31b84e2a057b574f0a5fa95f36c33d65941123";
   inputs.herdr.inputs.nixpkgs.follows = "nixpkgs";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
   outputs = { herdr, ... }:
     let
-      pinnedRev = "e8d7d9705a7a2c89cef4dd42079379f05685af87";
+      pinnedRev = "3e31b84e2a057b574f0a5fa95f36c33d65941123";
       packages = builtins.mapAttrs (_system: systemPackages:
         let
           patched = systemPackages.default.overrideAttrs (old: {
